@@ -2,7 +2,7 @@
 
 Set ADADIP_DATA to a local directory containing the two SPARCS extracts named
 cohort1_us_ny_sparcs_2021_40k.csv.gz and cohort1_us_ny_sparcs_2022_40k.csv.gz.
-Set ADADIP_OUT to a separate output directory. Run `python3 run.py` from
+Set ADADIP_OUT to a separate output directory. Run `python3 ny.py` from
 this folder with NumPy and pandas installed. No downloads are made. Only
 aggregate estimates are written. Do not include discharge extracts in releases.
 

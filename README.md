@@ -11,7 +11,7 @@ Tested with Python 3.14.5 on macOS. From the repository root, use an isolated en
     python -m pip install -r requirements.txt
     python reproduce.py --data /path/to/extracts --out /path/to/new-output
 
-The runner validates all six input SHA-256 digests before fitting. It executes the New York and external analyses and compares ten aggregate CSV files to expected/ with numeric tolerances of 1e-9. It regenerates Figure 1 in PNG and PDF. It fails if any digest or aggregate comparison fails. No records are downloaded. To analyse other extracts, use the two module scripts directly, setting ADADIP_DATA and ADADIP_OUT separately for each. Exact numerical replication needs the frozen source extracts. New provider exports can differ in ordering, compression and dates.
+The runner validates all six input SHA-256 digests before fitting. It executes the New York and external analyses and compares ten aggregate CSV files to expected_*.csv with numeric tolerances of 1e-9. It regenerates Figure 1 in PNG and PDF. It fails if any digest or aggregate comparison fails. No records are downloaded. To analyse other extracts, use the ny.py and external.py directly, setting ADADIP_DATA and ADADIP_OUT separately for each. Exact numerical replication needs the frozen source extracts. New provider exports can differ in ordering, compression and dates.
 
 ## Inputs and access
 
@@ -25,4 +25,4 @@ Use the exact filenames in inputs.sha256. Obtain the files from their providers 
 
 ## Output map
 
-Table 1 describes cohorts. Table 2 and Figure 1 use ny/point.csv rows with mode LHO. Table 3 uses external/uci_fold_local.csv (All, spec), and the held-out or internal validation columns of the three other external CSVs. Table 4 uses the cost delta rows of ny/point.csv, low.csv and high.csv. The intervals resample hospitals with fixed predictions. See ny/README.md for additional experiments. Sensitivity analyses are descriptive. The clinical settings and endpoints differ across datasets.
+Table 1 describes cohorts. Table 2 and Figure 1 use ny/point.csv rows with mode LHO. Table 3 uses external/uci_fold_local.csv (All, spec), and the held-out or internal validation columns of the three other external CSVs. Table 4 uses the cost delta rows of ny/point.csv, low.csv and high.csv. The intervals resample hospitals with fixed predictions. See NEW_YORK.md for additional experiments. Sensitivity analyses are descriptive. The clinical settings and endpoints differ across datasets.

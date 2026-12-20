@@ -6,5 +6,5 @@ output/
 __pycache__/
 .DS_Store
 *.csv
-!expected/*/*.csv
+!expected_*.csv
 .venv/

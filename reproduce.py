@@ -20,10 +20,13 @@ for module in ('ny','external'):
     dest = out/module
     dest.mkdir(parents=True)
     env = dict(os.environ, ADADIP_DATA=str(data), ADADIP_OUT=str(dest))
-    subprocess.run([sys.executable, str(root/module/'run.py')],env=env,check=True)
-    expected = root/'expected'/module
-    for ref in sorted(expected.glob('*.csv')):
-        pd.testing.assert_frame_equal(pd.read_csv(ref),pd.read_csv(dest/ref.name),
+    subprocess.run([sys.executable, str(root/(module+'.py'))],env=env,check=True)
+    files = sorted(dest.glob('*.csv'))
+    if len(files) != (6 if module == 'ny' else 4):
+        raise RuntimeError('Unexpected aggregate file count')
+    for result in files:
+        ref = root/('expected_'+result.name)
+        pd.testing.assert_frame_equal(pd.read_csv(ref),pd.read_csv(result),
                                       check_exact=False,rtol=1e-9,atol=1e-9)
-        print('Verified',module,ref.name)
+        print('Verified',module,result.name)
 subprocess.run([sys.executable,str(root/'plot.py'),str(out)],check=True)
