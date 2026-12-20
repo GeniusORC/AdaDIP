@@ -1,0 +1,10 @@
+Subset,Holdout,Encounters,Patients,Model,RIV_pct,MAE_days,Readmit30_HO_Ratio
+All,spec,101745,71509,Static,17.35,2.08,1.174
+All,spec,101745,71509,Adaptive,24.01,1.98,1.193
+All,spec,101745,71509,AdaDIP,26.73,1.93,1.153
+All,patient_nbr,101745,71509,Static,19.06,2.05,1.168
+All,patient_nbr,101745,71509,Adaptive,26.66,1.93,1.149
+All,patient_nbr,101745,71509,AdaDIP,29.45,1.89,1.104
+Known specialty,spec,51804,38669,Static,14.69,2.14,1.173
+Known specialty,spec,51804,38669,Adaptive,21.77,2.02,1.172
+Known specialty,spec,51804,38669,AdaDIP,25.7,1.96,1.124

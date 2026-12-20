@@ -1,0 +1,4 @@
+Cohort,Architecture,N_Groups,CV_RIV,LeaveStateOut_RIV,LSO_MAE_USD,Rural_Urban_HO_Ratio
+US CMS (15 States),1. Static Base DRG (No Severity/Geo),301,82.67,82.49,3631.6,0.819
+US CMS (15 States),2. Official CMS MS-DRG (No Geo Ridge),468,88.89,88.71,2607.69,0.725
+US CMS (15 States),3. AdaDIP (M2 Split + L2 Ridge Calib),458,88.58,88.41,2638.86,0.681

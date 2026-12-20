@@ -1,0 +1,3 @@
+,N_Test,Acc_All_Pct,Acc_Accepted_Tau070_Pct,Coverage_Tau070_Pct,ECE
+In-Network (20% Holdout),15750.0,94.41,98.55,92.96,0.0087
+Unseen Hospitals Zero-Shot (20% Hosps),14681.0,94.65,98.76,93.2,0.0075

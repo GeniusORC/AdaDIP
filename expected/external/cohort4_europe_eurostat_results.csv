@@ -1,0 +1,4 @@
+Cohort,Model,Groups,CV_RIV_pct,LCO_RIV_pct,LCO_MAE_days,Elderly_HO_pct,NonElderly_HO_pct,Elderly_HO_Ratio
+Europe Eurostat (hlth_co_inpst),Static ISHMT/ICD-10,147,38.01,36.72,3.239,9.6,2.79,3.441
+Europe Eurostat (hlth_co_inpst),AdaDIP (+M2 Age-Tier EB Split),582,44.74,42.97,2.851,3.69,4.33,0.853
+Europe Eurostat (hlth_co_inpst),AdaDIP Full (+M2 +M3 L2 Ridge),582,45.41,43.6,2.803,3.49,4.25,0.821
