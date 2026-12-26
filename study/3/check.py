@@ -1,0 +1,25 @@
+import pandas as pd,numpy as np
+from pathlib import Path
+p=Path('results')
+a=pd.read_csv(p/'country_runs.csv')
+assert len(a)==3*(26*131+2)
+assert a[a.design=='Fixed'].train.eq(3000).all()
+b=pd.read_csv(p/'euro_benchmark.csv')
+c=b[(b.country!='Pooled')].pivot(index='country',columns='model',values='MAE')
+print('country wins vs competitors',c.gt(c.AdaDIP,axis=0).sum())
+old=pd.read_csv('Europe26.csv').iloc[:-1].set_index('Country')
+np.testing.assert_allclose(c.AdaDIP,old.FullMAE)
+r=a.query('design=="All" and k==25 and model=="AdaDIP"').set_index('country')
+np.testing.assert_allclose(r.RIV,old.FullRIV)
+h=pd.read_csv(p/'hospital.csv')
+assert len(h)==4*(3*13+2*7) and np.isfinite(h.select_dtypes('number')).all().all()
+m=pd.read_csv(p/'updates.csv')
+for key,v in [('Frozen',np.inf),('All',0),('Threshold',.15)]:
+ x=pd.read_csv('rerun/ny/m4.csv')
+ np.testing.assert_allclose(m[(m.place=='NY')&(m.method==key)].MAE,x[x.delta==v].MAE)
+d=a.query('design=="Fixed" and k in [1,25]').pivot(index=['country','repeat'],columns=['model','k'],values='MAE')
+delta=pd.DataFrame({k:d[k][25]-d[k][1] for k in ['Static','Age','AdaDIP']}).groupby('country').mean()
+delta['Increment']=delta.AdaDIP-delta.Static
+delta.to_csv(p/'paired.csv')
+print(delta.describe().round(3));print('Negative counts',(delta<0).sum())
+print(h.query('design=="TimePrior" and threshold==2')[['model','MAE','gap']].round(2))

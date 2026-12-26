@@ -1,0 +1,30 @@
+AdaDIP | Index for the 7-figure article and its supplement
+
+Use this index for the submitted version. Numbering inside earlier analysis archives refers to development versions. Software 12 renders the current figures from Source_Data.zip. The archives retain original analysis identifiers to support verification.
+
+Display                     CSV paths relative to Source_Data.zip                  Software
+Figure 1                    coverage, results/euro_benchmark, OECD/later, chain/case_cells    3,6,8,10,12
+Figure 2 and Table 1        rerun/ny, rerun/external, Europe26                      1–3
+Figure 3                    results/curve, paired_targets                          3,4
+Figure 4                    means, transfer/paired                                 8,9
+Figure 5                    results/hospital (TimePrior)                           3
+Figure 6                    chain/cluster, chain/case_cells                        8
+Figure 7 and Table 2        ny/summary, ny/results2022 through ny/results2024        10
+Supplementary Figures 1–2   rerun/ny, rerun/external                               1,2
+Supplementary Figure 3      sensitivity, mechanism                                 4,5
+Supplementary Figure 4      means, blend_countries                                 9
+Supplementary Figures 5–6   results/curve, results/paired, balanced, paired_targets 3,4
+Supplementary Figure 7      transfer/draws                                         8
+Supplementary Figures 8–9   rerun/ny, results/hospital, results/intervals           1–3
+Supplementary Figure 10     chain/contrasts                                        7
+Supplementary Figure 11     chain/cluster                                          8
+Supplementary Figure 12     update/masked_hospital                                 8
+Supplementary Figure 13     budget/results                                         10
+Supplementary Tables 1–4    Europe26, rerun/external, rerun/ny and results/updates  1–3
+Supplementary Tables 5–8    chain, year/results, results/euro_benchmark, rerun/ny   1,3,7–9
+Further analyses            cai, budget, ny, europe, oecd                          10
+Sensitivity analyses        direction, fair, validation                            11
+
+Source records are governed by provider terms. No individual patient records are supplied. The OECD and Eurostat samples overlap. Uppercase OECD refers to the historical comparison and lowercase oecd to rolling windows. Keep archive member names case-sensitive. Assembly dates and hashes of downloadable data can change. Input checksums identify the frozen local extracts. The New York block samples are not a state census. No Chinese DIP settlement data were used.
+
+Coverage file columns in order: country name, ISO3, inclusion status, original Eurostat years, raw rows, eligible rows, included cells, OECD years, OECD rows, role, historical years, historical cells, later years, later cells, other cohorts, Eurostat test years, OECD test years, New York test years. Status 纳入 means included. 仅下载 means downloaded only.

@@ -1,3 +1,7 @@
+## Current manuscript
+
+See [the study directory](study/README.md) for the expanded experiments and all 20 figures. The original v4.0.1 baseline is documented below.
+
 # AdaDIP v4
 
 Reproduction package for adaptive case-mix grouping and hospital cost prediction. This research software does not calculate actual payments. The MIT licence applies to the software, not to the underlying datasets.
